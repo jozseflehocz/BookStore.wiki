@@ -9,3 +9,5 @@ Welcome to the BookStore wiki!
 ![Dummy data -out of stock](https://github.com/jozseflehocz/BookStore/blob/master/Screenshot_1533158531.png)
 ## Book details
 ![Book details](https://github.com/jozseflehocz/BookStore/blob/master/Screenshot_1533158549.png)
+## New book with field hints and validation
+![New book](https://github.com/jozseflehocz/BookStore/blob/master/Screenshot_1533160483.png)
