@@ -11,3 +11,5 @@ Welcome to the BookStore wiki!
 ![Book details](https://github.com/jozseflehocz/BookStore/blob/master/Screenshot_1533158549.png)
 ## New book with field hints and validation
 ![New book](https://github.com/jozseflehocz/BookStore/blob/master/Screenshot_1533160483.png)
+## Edit book
+![Edit book](https://github.com/jozseflehocz/BookStore/blob/master/Screenshot_1533160493.png)
