@@ -4,6 +4,8 @@ Welcome to the BookStore wiki!
 ![Empty database](https://github.com/jozseflehocz/BookStore/blob/master/Screenshot_1533158493.png)
 ## Dummy Data
 ### 1 piece
-![Empty database](https://github.com/jozseflehocz/BookStore/blob/master/Screenshot_1533158526.png)
+![Dummy data -1 piece](https://github.com/jozseflehocz/BookStore/blob/master/Screenshot_1533158526.png)
 ### Out of stock
-![Empty database](https://github.com/jozseflehocz/BookStore/blob/master/Screenshot_1533158531.png)
+![Dummy data -out of stock](https://github.com/jozseflehocz/BookStore/blob/master/Screenshot_1533158531.png)
+## Book details
+![Book details](https://github.com/jozseflehocz/BookStore/blob/master/Screenshot_1533158549.png)
